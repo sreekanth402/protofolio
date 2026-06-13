@@ -5,7 +5,8 @@
     "jsx": "react-jsx",
     "module": "ESNext",
     "lib": ["ES2022", "DOM", "DOM.Iterable"],
-    "types": ["vite/client"],
+    // removed explicit vite/client types to avoid missing type definition error
+    // add vite types via installed packages or IDE settings if needed
 
     /* Bundler mode */
     "moduleResolution": "Bundler",
